@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ishan Deshpande | Data Engineer</title>
+  <meta name="description" content="Ishan Deshpande is a senior data engineer in Pune, building data pipelines and lakehouse platforms on Azure, Databricks and Microsoft Fabric.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Ishan Deshpande | Data Engineer">
+  <meta property="og:description" content="Data pipelines and lakehouse platforms on Azure, Databricks and Microsoft Fabric.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Apple devices use SF Pro from the system; everyone else gets Inter. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__name" href="#top">Ishan Deshpande</a>
+      <nav aria-label="Sections">
+        <ul class="nav__links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li class="nav__wide"><a href="#experience">Experience</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li class="nav__wide"><a href="#writing">Writing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero__inner">
+        <figure class="hero__photo" id="hero-photo" hidden></figure>
+        <h1 class="hero__name" data-bind="profile.name">Ishan Deshpande</h1>
+        <p class="hero__role" data-bind="profile.role">Senior Data Engineer</p>
+        <p class="hero__statement" data-bind="profile.statement">I build the pipelines that turn raw data into tables teams can trust.</p>
+        <div class="hero__actions">
+          <a class="pill" href="#contact">Get in touch</a>
+          <a class="more" href="#writing">Read my writing</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About: the statement brightens word by word as you scroll -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 class="visually-hidden" id="about-title">About</h2>
+        <p class="statement" id="statement" data-bind="about.statement"></p>
+        <dl class="facts" id="facts"></dl>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <header class="section__head section__head--center">
+          <h2 class="headline" id="stack-title">How I work with data.</h2>
+          <p class="lede">My toolkit, in the order data moves through it.</p>
+        </header>
+        <ol class="tiles tiles--4" id="flow"></ol>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 class="headline" id="exp-title">Experience.</h2>
+        </header>
+        <ol class="rows" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- Certifications: the one light section -->
+    <section class="section section--light" id="certifications" aria-labelledby="certs-title">
+      <div class="wrap">
+        <header class="section__head section__head--center">
+          <h2 class="headline" id="certs-title">Certifications.</h2>
+          <p class="lede" id="certs-intro"></p>
+        </header>
+        <div class="cert-groups" id="certs"></div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section--gallery" id="gallery" aria-labelledby="gallery-title" hidden>
+      <div class="wrap">
+        <header class="section__head">
+          <h2 class="headline" id="gallery-title">Away from the keyboard.</h2>
+          <p class="lede" id="gallery-intro"></p>
+        </header>
+      </div>
+      <div class="scroller" id="gallery-scroller" tabindex="0" aria-label="Photo gallery, scroll horizontally">
+        <ul class="scroller__track" id="gallery-grid"></ul>
+      </div>
+      <div class="wrap scroller__controls">
+        <button class="round" type="button" id="gallery-prev" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>
+        </button>
+        <button class="round" type="button" id="gallery-next" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Writing -->
+    <section class="section" id="writing" aria-labelledby="writing-title">
+      <div class="wrap">
+        <header class="section__head section__head--center">
+          <h2 class="headline" id="writing-title">Writing.</h2>
+          <p class="lede" id="writing-intro"></p>
+          <a class="more" id="blog-link" href="https://www.ishandeshpande.com/blogs">Read the blog</a>
+        </header>
+        <ul class="tiles tiles--3" id="posts" hidden></ul>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education" aria-labelledby="edu-title">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 class="headline" id="edu-title">Education.</h2>
+        </header>
+        <ol class="rows" id="edu"></ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 class="headline headline--xl" id="contact-title">Let’s talk.</h2>
+        <p class="lede">Have a data problem worth solving? I’d like to hear about it.</p>
+        <a class="contact__email" id="contact-email" href="mailto:ishan@ishandeshpande.com">ishan@ishandeshpande.com</a>
+        <ul class="contact__links" id="socials"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>Copyright © <span id="year">2026</span> Ishan Deshpande. All rights reserved.</p>
+      <p>Pune, India</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

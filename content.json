@@ -1,0 +1,261 @@
+{
+  "profile": {
+    "name": "Ishan Deshpande",
+    "role": "Senior Data Engineer",
+    "statement": "I build the pipelines that turn raw, messy data into tables teams can trust, on Azure, Databricks and Microsoft Fabric.",
+    "email": "ishan@ishandeshpande.com",
+    "photo": "",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ishandeshpande15"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ishan1510"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/ishan_deshpande_"
+      }
+    ]
+  },
+  "about": {
+    "statement": "I’m a data engineer with seven years in IT, building pipelines and analytics platforms for global clients in finance, retail and lending. Most days I shape silver-layer data into the gold-layer models that reports and decisions run on. Lately I’m going deeper into machine learning, and writing about what I learn.",
+    "facts": [
+      {
+        "label": "Based in",
+        "value": "Pune, India"
+      },
+      {
+        "label": "Works with",
+        "value": "Azure, Databricks, Microsoft Fabric"
+      },
+      {
+        "label": "Industries",
+        "value": "Finance, retail, lending"
+      },
+      {
+        "label": "Off duty",
+        "value": "Photography, badminton, football, cricket, cooking"
+      }
+    ]
+  },
+  "pipeline": [
+    {
+      "stage": "Ingest",
+      "layer": "Sources to bronze",
+      "tools": [
+        "Azure Data Factory",
+        "Microsoft Fabric"
+      ],
+      "note": "Getting data in reliably, on schedule, from wherever it lives."
+    },
+    {
+      "stage": "Process",
+      "layer": "Bronze to silver",
+      "tools": [
+        "Databricks",
+        "PySpark"
+      ],
+      "note": "Cleaning, deduplicating and conforming data at scale."
+    },
+    {
+      "stage": "Model",
+      "layer": "Silver to gold",
+      "tools": [
+        "SQL",
+        "dbt"
+      ],
+      "note": "Business-ready models that analysts can build on."
+    },
+    {
+      "stage": "Serve",
+      "layer": "Gold to decisions",
+      "tools": [
+        "Power BI"
+      ],
+      "note": "Reports and dashboards people actually open."
+    }
+  ],
+  "experience": [
+    {
+      "when": "Oct 2025 – now",
+      "role": "Senior Data Engineer",
+      "org": "NCS",
+      "detail": "Building gold-layer data products on Databricks for a banking client.",
+      "current": true
+    },
+    {
+      "when": "2022 – Sep 2025",
+      "role": "Lead Data Engineer",
+      "org": "Intellify Solutions",
+      "detail": "Led data engineering delivery for clients across retail and lending."
+    },
+    {
+      "when": "Before 2022",
+      "role": "Data Engineer",
+      "org": "Vodafone Intelligent Solutions",
+      "detail": "Data pipelines and analytics at enterprise scale."
+    }
+  ],
+  "certifications": {
+    "intro": "Twelve certifications across Databricks and Microsoft. Add a link to each and it becomes a verified credential.",
+    "groups": [
+      {
+        "title": "Professional and expert",
+        "tier": "top",
+        "items": [
+          {
+            "name": "Databricks Certified Data Engineer Professional",
+            "issuer": "Databricks",
+            "code": "",
+            "url": "",
+            "badge": ""
+          },
+          {
+            "name": "Azure Solutions Architect Expert",
+            "issuer": "Microsoft",
+            "code": "AZ-305",
+            "url": "",
+            "badge": ""
+          }
+        ]
+      },
+      {
+        "title": "Associate",
+        "tier": "mid",
+        "items": [
+          {
+            "name": "Fabric Data Engineer",
+            "issuer": "Microsoft",
+            "code": "DP-700",
+            "url": "",
+            "badge": ""
+          },
+          {
+            "name": "Fabric Analytics Engineer",
+            "issuer": "Microsoft",
+            "code": "DP-600",
+            "url": "",
+            "badge": ""
+          },
+          {
+            "name": "MLOps Associate",
+            "issuer": "Microsoft",
+            "code": "AI-300",
+            "url": "",
+            "badge": ""
+          },
+          {
+            "name": "Azure Data Engineer",
+            "issuer": "Microsoft",
+            "code": "DP-203",
+            "url": "",
+            "badge": ""
+          },
+          {
+            "name": "Power BI Data Analyst",
+            "issuer": "Microsoft",
+            "code": "PL-300",
+            "url": "",
+            "badge": ""
+          },
+          {
+            "name": "Azure Administrator",
+            "issuer": "Microsoft",
+            "code": "AZ-104",
+            "url": "",
+            "badge": ""
+          }
+        ]
+      },
+      {
+        "title": "Fundamentals",
+        "tier": "base",
+        "items": [
+          {
+            "name": "Azure Fundamentals",
+            "issuer": "Microsoft",
+            "code": "AZ-900",
+            "url": "",
+            "badge": ""
+          },
+          {
+            "name": "Azure AI Fundamentals",
+            "issuer": "Microsoft",
+            "code": "AI-900",
+            "url": "",
+            "badge": ""
+          },
+          {
+            "name": "Azure Data Fundamentals",
+            "issuer": "Microsoft",
+            "code": "DP-900",
+            "url": "",
+            "badge": ""
+          },
+          {
+            "name": "Power Platform Fundamentals",
+            "issuer": "Microsoft",
+            "code": "PL-900",
+            "url": "",
+            "badge": ""
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "intro": "I take photos when I’m not building pipelines. A few recent frames.",
+    "items": [
+      {
+        "src": "assets/photos/placeholder-1.svg",
+        "alt": "Placeholder photo",
+        "caption": "Replace with your photo"
+      },
+      {
+        "src": "assets/photos/placeholder-2.svg",
+        "alt": "Placeholder photo",
+        "caption": ""
+      },
+      {
+        "src": "assets/photos/placeholder-3.svg",
+        "alt": "Placeholder photo",
+        "caption": ""
+      },
+      {
+        "src": "assets/photos/placeholder-4.svg",
+        "alt": "Placeholder photo",
+        "caption": ""
+      },
+      {
+        "src": "assets/photos/placeholder-5.svg",
+        "alt": "Placeholder photo",
+        "caption": ""
+      }
+    ]
+  },
+  "writing": {
+    "intro": "Practical notes on data engineering, and lately machine learning, written for people doing the work.",
+    "blogUrl": "https://www.ishandeshpande.com/blogs",
+    "posts": []
+  },
+  "education": [
+    {
+      "when": "2016 – 2019",
+      "title": "Bachelor of Computer Science",
+      "place": "Pune University"
+    },
+    {
+      "when": "2014 – 2016",
+      "title": "HSC",
+      "place": "Sinhgad Institute of Arts, Science & Commerce"
+    },
+    {
+      "when": "2014",
+      "title": "SSC",
+      "place": "Sinhgad Spring Dale School"
+    }
+  ]
+}
